@@ -1,0 +1,90 @@
+Better Ui in general, 
+
+Further more i want to integrate all UI systems, 
+
+Could we move classes like arrow indicator, deployment zone, info popup, reward screen, sidebarpanel, spawn indicator, tile indicator, unit effect indicator all as an child class of the UI superclass which is currently unused, Rework those classes and group them so duplicate code is removed, 
+
+
+PLEase do not add too much to UI itself, it should not have too much code because it needs to be able to accomodate all sorts of UI elements, 
+
+Instead please make new child classes that these elements can be grouped under
+
+
+(Story is about settlers building a colony in an alien planet) The first portion of the game is about establishing your colony, the second half lasts until you die and is ab out surviving the attacks from aliens)
+
+Different sprite for boss enemies
+
+Sound, Animation, visuals
+
+Low Priority:
+
+- Potential shop and items. (prob not)
+
+- Possibly improve enemy ai Possibly refine current turn system. 
+
+- Pressing end turn button should prompt you if you have attacks or moves left on your mechs and on which mech
+
+- More modular UI
+
+
+
+
+Potential advance enemy prediction
+
+Bugs: 
+-Enemy ai sometimes randomly crashes and doesn't allow you to do your turn
+-Balance is all fucked because rewards scale too quickly
+-Not sure if healer enemies are working correctly?
+-Later on ending turn can crash the game?
+
+
+Finished:
+After defeating encounters need system to generate random buffs to give players, give them a choice of 3 different randomly generated permanent buffs, allow them to choose where to apply it, System to place your own characters on the field, Objectives for the player to complete on each stage. Protect civilian, Protect building, kill enemies, survive for x turns, destroy building, potential time limit added to all prior
+-Fixed screen size, 
+-End turn button at top to end everyones turns
+Ui, to see the stats of enemies, Ui to see the stats of players,
+Health is not conserved between encounters,
+not doing an objective means you don't get the reward, not that you lose the game, 
+
+-Click on mech, available movement highlighted, click to move there, 
+-click on mech, click on attack button , click in direction of attack
+-Display to switch between alive mechs easily
+-Statistics, of all unit types on side bar, Statistics of tile effects on side bar, Statistics of active unit effects displayed on the active unit. 
+-Display of current movement left and attacks left
+-Objective display, displaying current objective, time left etc
+tile size scales properly to screen size
+Potential repair command added
+Stage count UI (Wave count)
+
+Mechs have limited upgrade slots,
+Tweak deploy ment zone to be able to generate anywhere. 
+
+Potentially add healing/ supporting cababilities
+
+
+Add a healing system to aoe/ targeted attack (Not added to generation yet)
+Add in reverseable status effects (NOT added to generation yet)
+
+Let players decide their starting comp
+Proper into the breach style UI. , Drag based movement like into the breech. 
+
+ you must use abilities to heal, or you choose an option from one of the three options you get when winning. 
+
+Add incentive to not only upgrade 1 mech. 
+Potential reward rehaul to allow you to replace dead mechs, increase upgrade capacity, 
+ Upgrades can be swapped between mechs, Inventory system to store upgrades, Mechs upgrade To gain more upgrade slots 
+Add scrolling to the side bar
+-Hurt Health is not persisting
+-On the reward screen, switching back and forth between mechs regenerates the rewards
+
+-Not currently seeing the time limit added to objectives
+-Currently fixed party size
+-Mech persistence is fucked (does not give you the correct mechs only defaults)
+-The new mech reward is working weirdly
+-Not currently seeing if the revive all mechs is working properly
+option to pick a reward and put it directly in the inventory instead of equiping it
+Make wall generation less prominent, more noise based, increase the prominence of tile effects like damage in puddles
+Possibly refine current reward system, current healing system etc, 
+Fix the scaling of the rewards screen, (Currently basically a placeholder needs visual rework)
+-Double clicking end all turns crashes it?
+
